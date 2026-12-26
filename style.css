@@ -2987,3 +2987,150 @@ footer a:hover {
         transition: none;
     }
 }
+
+/* All-Access Pass (#pass) */
+#pass .pass-band {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 40px;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, rgba(124, 92, 255, 0.16), rgba(20, 20, 24, 0.6) 55%);
+}
+
+#pass h2 {
+    font-size: clamp(32px, 4.4vw, 48px);
+    margin-bottom: 16px;
+}
+
+#pass .lead {
+    color: var(--muted);
+    max-width: 520px;
+}
+
+.pass-price {
+    margin-top: 28px;
+    font-size: 76px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+}
+
+.pass-price small {
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--muted);
+    letter-spacing: 0;
+}
+
+.pass-save {
+    display: inline-block;
+    margin: 12px 0 24px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pass-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pass-list li {
+    position: relative;
+    padding: 10px 0 10px 32px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    font-size: 16px;
+}
+
+.pass-list li:last-child {
+    border-bottom: 0;
+}
+
+.pass-list li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 16px;
+    width: 12px;
+    height: 6px;
+    border-left: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    transform: rotate(-45deg);
+}
+
+/* Joviseo UI MCP (#mcp) */
+.mcp-cmd {
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #0f0f14;
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.mcp-cmd code {
+    font: inherit;
+    color: #b9a9ff;
+}
+
+.mcp-tools {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+    display: grid;
+    gap: 10px;
+}
+
+.mcp-tools li {
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.mcp-tools b {
+    display: block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.mcp-tools span {
+    display: block;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+    #pass .pass-band {
+        grid-template-columns: 1fr;
+        padding: 28px;
+    }
+
+    .pass-price {
+        font-size: 64px;
+    }
+}
+
+.split > * {
+    min-width: 0;
+}
+
+.mcp-cmd {
+    max-width: 100%;
+}

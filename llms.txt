@@ -1,0 +1,102 @@
+# Joviseo — Framer code components, templates and plugins
+
+> Joviseo builds small, polished Framer code components, templates and plugins.
+> 37 paid code components ($425 bought separately), 10 free components, 4 Framer templates and 4 Framer plugins.
+> Home: https://joviseo.vercel.app/
+
+## All-Access Pass — $79 once
+
+All 37 paid Framer code components — install links and 37 setup guides in one ZIP — and every component released from now on.
+- Price: $79 USD, one-time payment ($425 bought one by one; save $346, 81.4%)
+- Checkout: https://buy.polar.sh/polar_cl_BjOT4SXJhmg3A5cF9LdSpsrdJVtFYb4L5b5BB1ClPls
+- Includes: 37 paid Framer code components, every future component, unlimited personal and client projects, 14-day refund policy
+- Refund policy: https://joviseo.vercel.app/refund.html
+- Terms: https://joviseo.vercel.app/terms.html
+
+## Joviseo UI MCP — free, open source (MIT)
+
+Free MCP server for Claude Code, Cursor and Windsurf. No API key. No LLM.
+Install: claude mcp add joviseo-ui -- npx -y github:joviseo/joviseo-ui-mcp
+GitHub: https://github.com/joviseo/joviseo-ui-mcp
+Tools:
+- list_components: browse the catalog; defaults to the 10 free components. Filters: tier (free/paid/all), kind, category, query, max_price
+- get_component_guide: install steps and property controls for a free component; price, demo and buy link for a paid one
+- recommend_for_page: 3 to 6 component picks for a page type (saas-landing, pricing, blog, portfolio, ecommerce-sale, guesthouse-booking, docs), with optional needs and budget
+- get_design_rules: typography, color, spacing, motion, accessibility, copy
+- get_install_snippet: copy-ready install text for 1 to 10 component ids
+Paid install links are never returned by the MCP server. They are delivered by Polar after purchase.
+
+## Free components (10)
+
+- Reading Progress Bar — https://www.framer.com/marketplace/components/reading-progress-bar/
+- Text Scramble Button — https://www.framer.com/marketplace/components/text-scramble-button/
+- Magnetic Pull Button — https://www.framer.com/marketplace/components/magnetic-pull-button/
+- Typing Effect Text — https://www.framer.com/marketplace/components/typing-effect-text/
+- Dark Mode Toggle — https://www.framer.com/marketplace/components/dark-mode-toggle/
+- Info Tooltip — https://www.framer.com/marketplace/components/info-tooltip/
+- Synced Hotspots — https://www.framer.com/marketplace/components/synced-hotspots/
+- Synced Accordion — https://www.framer.com/marketplace/components/synced-accordion/
+- Liquid Preloader — https://www.framer.com/marketplace/components/liquid-preloader/ — demo: https://cultural-universe-619242.framer.app/preloader
+- Living Landscape — https://www.framer.com/marketplace/components/living-landscape/ — demo: https://joviseo-scroll-to-top.framer.website/landscape-lite
+
+## Paid code components (37, $425)
+
+- Bento Grid Pro — $15 — demo: https://joviseo-scroll-to-top.framer.website/bento — https://www.framer.com/marketplace/components/bento-grid-pro/ — buy: https://buy.polar.sh/polar_cl_4AW5i5PiketTEeEJ9pHuGIKI9yX2goRe6I12g3htKOF
+- Review Wall Pro — $12 — demo: https://joviseo-scroll-to-top.framer.website/testimonials — https://www.framer.com/marketplace/components/review-wall-pro/ — buy: https://buy.polar.sh/polar_cl_V4h7WU7OG2x4FTjOjRWP86UY3g5gPBvcx8w8E0KmtqZ
+- Klaviyo Growth Pro — $24 — demo: https://joviseo-scroll-to-top.framer.website/klaviyo — https://www.framer.com/marketplace/components/klaviyo-growth-pro/ — buy: https://buy.polar.sh/polar_cl_MeqoIa6oqiGAQRV54asZIExLrChn7Fmdk7y0w3oU8cv
+- Studio Quote Planner — $19 — demo: https://joviseo-scroll-to-top.framer.website/studio-quote — https://www.framer.com/marketplace/components/studio-quote-planner/ — buy: https://buy.polar.sh/polar_cl_kvvrlJ8S7KNAbXsIRPi0e8WPWU5uaXpYVxHCw3gdXM2
+- ROI & Savings Pro — $17 — demo: https://joviseo-scroll-to-top.framer.website/roi — https://www.framer.com/marketplace/components/roi-savings-pro/ — buy: https://buy.polar.sh/polar_cl_MABU47J0YC5AxBUKyO9yeNGCQVhyiafrlxgmd4IGHPn
+- Logo Marquee Pro — $12 — demo: https://joviseo-scroll-to-top.framer.website/marquee — https://www.framer.com/marketplace/components/logo-marquee-pro/ — buy: https://buy.polar.sh/polar_cl_AYeZbRasvLAOIrBqH347IqkqBuwua6u04fupI4aJWsu
+- Scroll To Top Ring — $5 — https://www.framer.com/marketplace/components/scroll-to-top-ring/ — buy: https://buy.polar.sh/polar_cl_6uKYDg3TZO0FccoBznIx7UxrDW07LBokQc8IP2xKmae
+- Before After Compare — $5 — demo: https://cultural-universe-619242.framer.app/compare — buy: https://buy.polar.sh/polar_cl_obz5RXj7uviPs0LRnL4gED2Vn5N6DrlLDUywd4HmzHA
+- Hover Spotlight Card — $5 — demo: https://cultural-universe-619242.framer.app/spotlight — buy: https://buy.polar.sh/polar_cl_KqZ94pOHbo7iocBYxCghHmIzb8BbQna4BeVpU3gAGsC
+- Countdown Timer — $5 — demo: https://cultural-universe-619242.framer.app/countdown — buy: https://buy.polar.sh/polar_cl_HlNbffkZYZZz9wBLIqVoG8lrkxBfTMc0NOaxu0JHZxn
+- Live Pricing Toggle — $5 — demo: https://cultural-universe-619242.framer.app/pricing — buy: https://buy.polar.sh/polar_cl_hPH75TXULxg2fKfuqYcdwuXCpNXAaoVRJoOsO2iziuf
+- Live Pricing Slider — $9 — demo: https://cultural-universe-619242.framer.app/slider — buy: https://buy.polar.sh/polar_cl_UXcgwNz7HktKk4bplDXsNXb5lC9qXaKunkH7L0UEZWy
+- Article TOC — $9 — demo: https://cultural-universe-619242.framer.app/toc — buy: https://buy.polar.sh/polar_cl_3tMbGAoZ57dbZRH6RXKq7PR3v3rBd9pmQktcx1Ikbqj
+- Article Image Zoom — $7 — demo: https://joviseo-scroll-to-top.framer.website/demo-posts/image-zoom-demo — buy: https://buy.polar.sh/polar_cl_UKniVP5Gve8hbBzWttlF8MtUBZ7CuCEwdMOie2p02hq
+- Exit Offer Popup — $9 — demo: https://cultural-universe-619242.framer.app/popup — buy: https://buy.polar.sh/polar_cl_ItWJgISB0ATFY8RazIKlxO3hS4b5b48AYWmA20tMWeS
+- Searchable FAQ — $9 — demo: https://cultural-universe-619242.framer.app/faq — buy: https://buy.polar.sh/polar_cl_elaBALNqiwHJ3t1UITaL6u9uS7tjyav2d6qFs34no7L
+- Sticky CTA Bar — $5 — demo: https://cultural-universe-619242.framer.app/cta — buy: https://buy.polar.sh/polar_cl_YfnD4GOhf8ifcqILb7iNku7JTwrUJlM5Ea4na2pHPKl
+- Coupon Code Box — $5 — demo: https://cultural-universe-619242.framer.app/coupon — buy: https://buy.polar.sh/polar_cl_8gmwppx6PHh25N0lVmskI8whbKReGCsLaNX0U16CJPg
+- Feature Tabs — $5 — demo: https://cultural-universe-619242.framer.app/features — buy: https://buy.polar.sh/polar_cl_JQd9AR6WvKrcdJv1Q1nghcm6eTlh3ATljZtcI2NG9p3
+- Animated Chart — $7 — demo: https://cultural-universe-619242.framer.app/chart — buy: https://buy.polar.sh/polar_cl_iToAGg9zaFa4bjDsJQCQIQnlQv7q1I560ISDV4M3N7f
+- Synced Carousel — $7 — demo: https://cultural-universe-619242.framer.app/carousel — buy: https://buy.polar.sh/polar_cl_OqhqzV7I2h7A6o6V2Jb72UW5SNhHcZJaQ4GYv1E18nc
+- Live Pricing Table — $9 — demo: https://cultural-universe-619242.framer.app/table — buy: https://buy.polar.sh/polar_cl_hPU7P5IUvjwXGHSMtZ9jh5hkcKWhBGruGfwHx2qOpzg
+- Synced Deck — $7 — demo: https://cultural-universe-619242.framer.app/deck — buy: https://buy.polar.sh/polar_cl_YwkF3i9KDFlXfE23cEbDzUElmXTznPNb1JWaS0njZvU
+- Quick Order Cart — $19 — demo: https://joviseo-scroll-to-top.framer.website/quickordercart — buy: https://buy.polar.sh/polar_cl_IFMqH57eUErzE37owTWDGcEbKwJHQZr4rIE16319500
+- Store Locator Map — $19 — demo: https://store-locator-cms.framer.website — buy: https://buy.polar.sh/polar_cl_BIspqjeAIwPdhLG09ydFDGkHH8C9dKtJYcYTi1mKc1N
+- Store Locator — Google Maps Edition — $29 — demo: https://cultural-universe-619242.framer.app/google — buy: https://buy.polar.sh/polar_cl_Ip7ShaL9h65Ahj7QVOdCm0LhUQF9ekBxUYpCy1vgKfJ
+- Chapter Video Player — $12 — demo: https://cultural-universe-619242.framer.app/video — buy: https://buy.polar.sh/polar_cl_lVbVwSeoSQyRYHaOge7Age9nKsUGILvvW30z03E5ueD
+- Column Switcher — $9 — demo: https://cultural-universe-619242.framer.app/grid — buy: https://buy.polar.sh/polar_cl_erfzS2vtQLJswnUdsMesDiXZ7DeR0Dlvm0I3B0BwXnf
+- Synced Globe — $9 — demo: https://cultural-universe-619242.framer.app/globe — buy: https://buy.polar.sh/polar_cl_MiCWhRzThNmN4GwFyiPxX7B3Izm3yVYx8v6wS0nxWYW
+- Glide Mega Menu — $12 — demo: https://joviseo-scroll-to-top.framer.website/menu — buy: https://buy.polar.sh/polar_cl_x8wWZtjkdUW9Hwx3iMLryRpAd8XYc2YDsl9Wy1fSBbX
+- Stay Quote Calendar — $15 — demo: https://joviseo-scroll-to-top.framer.website/stay — buy: https://buy.polar.sh/polar_cl_KascMxz3MAK15pQoOUysEDqmFJtZTJFE4yVnF4ITWBZ
+- Living Landscape Pro — $12 — demo: https://joviseo-scroll-to-top.framer.website/landscape — buy: https://buy.polar.sh/polar_cl_kM50UFfDIux8IBcM7aKcl9Q0xHWTleT4H98yy3EA7Lz
+- Stepwise Form Pro — $19 — demo: https://joviseo-scroll-to-top.framer.website/forms — buy: https://buy.polar.sh/polar_cl_3DHMnMceDgmDmtYiIcRdb1GoXy1hO9rDKGqSv1qkAA5
+- Stepwise Form for Framer Forms — $19 — demo: https://joviseo-scroll-to-top.framer.website/form — buy: https://buy.polar.sh/polar_cl_K1FTyqRSoWvZAdZHwYjmuKDISCbJ4O97Z8jZI09RS1z
+- Warp Scroll Gallery — $12 — demo: https://joviseo-scroll-to-top.framer.website/warp — buy: https://buy.polar.sh/polar_cl_dNAnpmlGboE2MPFuOT4KfaWePauA2JeGb3V5k2fgSSW
+- Metric Counter Pro — $12 — demo: https://joviseo-scroll-to-top.framer.website/metric — https://www.framer.com/marketplace/components/metric-counter-pro/ — buy: https://buy.polar.sh/polar_cl_0A525pKIee6arPIEWMXrSu7MlFTo7l8kWAt1X1RsTa9
+- 3D Flipbook Pro — $15 — demo: https://joviseo-scroll-to-top.framer.website/flipbook — https://www.framer.com/marketplace/components/3d-flipbook-pro/ — buy: https://buy.polar.sh/polar_cl_quhtmCb49g0eiLv4yyhTv6rjwwvif0ybErlWh1to2IO
+
+## Templates (4)
+
+- Veloce Launchpad — $49 — live preview: https://veloce-ai.framer.website — buy: https://buy.polar.sh/polar_cl_qlC4IlYCtineJdjv3ygk4VeopbCy4N1W5VDpF3ljl0K
+- Notewell Journal — $49 — live preview: https://notewell-journal.framer.website — buy: https://buy.polar.sh/polar_cl_iqLiqDSglmlyixu1rZSsps9pFAaLQ9NwhsuKX3VJGgg
+- Nestwell — $59 — live preview: https://nestwell-stay.framer.website — buy: https://buy.polar.sh/polar_cl_IhBHpwxxeoDEl8y9vvJxiClCwGBiAmXUYQdRR17xxii
+- Linden Cove — $59 — live preview: https://cultural-triceratops-842514.framer.app — buy: https://buy.polar.sh/polar_cl_lfjjTaZbZ03Cywv2e1u0qNMFkwaLOgpzxJFHB2vGpF9
+
+## Plugins (4)
+
+- SEO & Meta Audit Pro — $19 — https://www.framer.com/marketplace/plugins/seo-meta-audit-pro/ — buy: https://buy.polar.sh/polar_cl_HVdzwJBvyCEBqrlPrWNTRvD2AzqAxQF2Rausq0HWN7j
+- Style Guide Generator — $15 — https://www.framer.com/marketplace/plugins/style-guide-generator/ — buy: https://buy.polar.sh/polar_cl_1Mxk5qm0XlguYham8wAGUaa27y1oS2k6ivikS1mJTKC
+- CMS Bulk Inspector & Cleaner — $15 — https://www.framer.com/marketplace/plugins/cms-bulk-inspector-cleaner/ — buy: https://buy.polar.sh/polar_cl_HuS8pqsALT1qPlH1QYr7LSLFiXQrFztFvKK4E2AulVP
+- Asset & Image Size Auditor — $12 — https://www.framer.com/marketplace/plugins/asset-image-size-auditor/ — buy: https://buy.polar.sh/polar_cl_eQqKcKdB20Wfu51wC7j7HccrNv9NTbQjyDSKy01HPQW
+
+## Pages
+
+- Landing: https://joviseo.vercel.app/
+- Terms: https://joviseo.vercel.app/terms.html
+- Refund policy: https://joviseo.vercel.app/refund.html
+- Privacy policy: https://joviseo.vercel.app/privacy.html
+- llms.txt: https://joviseo.vercel.app/llms.txt
